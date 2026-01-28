@@ -1,0 +1,12 @@
+# Özel Veriler
+**/.env
+**/widget_cache.json
+
+# Python Gereksinimleri
+**/__pycache__/
+**/venv/
+**/.venv/
+
+# Sistem
+.DS_Store
+/tmp/
